@@ -1,0 +1,22 @@
+.title-cards {
+  padding: 0 3rem;
+  margin-top: 20px;
+}
+
+.title-cards h2 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.cards-row {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+}
+
+.card-img {
+  width: 180px;
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
